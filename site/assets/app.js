@@ -11,7 +11,7 @@
       toc: 'Índice', contents: 'Contenido', language: 'Idioma', theme: 'Cambiar tema',
       present: 'Presentar', exit: 'Salir',
       prev: 'Anterior', next: 'Siguiente', copy: 'Copiar', copied: 'Copiado',
-      training: 'Formación', minutes: 'min', branch: 'Rama', start: 'Inicio',
+      training: 'Formación', minutes: 'min', start: 'Inicio',
       allTrainings: 'Todas las formaciones', learner: 'Get started',
       edit: 'Editar esta página',
       keys: '← → navegar · F pantalla completa · Esc salir',
@@ -23,7 +23,7 @@
       toc: 'Contents', contents: 'Contents', language: 'Language', theme: 'Toggle theme',
       present: 'Present', exit: 'Exit',
       prev: 'Previous', next: 'Next', copy: 'Copy', copied: 'Copied',
-      training: 'Training', minutes: 'min', branch: 'Branch', start: 'Start',
+      training: 'Training', minutes: 'min', start: 'Start',
       allTrainings: 'All trainings', learner: 'Get started',
       edit: 'Edit this page',
       keys: '← → navigate · F fullscreen · Esc exit',
@@ -106,9 +106,6 @@
       <h1>${esc(localized(meta.title))}</h1>
       <p class="lead">${esc(localized(meta.summary))}</p>
       ${window.marked.parse(introMd)}
-      <ul class="meta">
-        <li class="chip">${esc(ui.branch)} <code>${esc(state.branch)}</code></li>
-      </ul>
       <div class="hero-links">
         ${link('learner')}
       </div>`;
