@@ -10,6 +10,13 @@ Contenido de la web de esta formación. Convenciones (ver site/README.md):
 - Enlaces "repo:ruta" apuntan al fichero en GitHub, en la rama publicada.
 -->
 
+```flow
+Introducción | Qué veremos hoy y qué no.
+Contexto | Dónde encaja GitOps en nuestra plataforma.
+Teoría | Clúster, manifiestos, reconciliación y GitOps en CI/CD.
+Demo | GitOps con kind: un commit, un drift y un rollback.
+```
+
 ## De qué va esta charla (y de qué no) {Alcance}
 
 Cómo llega el software a ejecutarse, **no el software en sí**.
