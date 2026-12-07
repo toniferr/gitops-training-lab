@@ -11,8 +11,8 @@ Content of this training's website. Conventions (see site/README.md):
 -->
 
 ```flow
-Introduction | What we'll cover today, and what we won't.
-Context | Where GitOps fits in our platform.
+Introduction | Scope.
+Context | How I work with GitOps day to day.
 Theory | Clusters, manifests, reconciliation and GitOps in CI/CD.
 Demo | GitOps with kind: a commit, a drift and a rollback.
 ```

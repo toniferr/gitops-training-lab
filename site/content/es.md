@@ -11,8 +11,8 @@ Contenido de la web de esta formación. Convenciones (ver site/README.md):
 -->
 
 ```flow
-Introducción | Qué veremos hoy y qué no.
-Contexto | Dónde encaja GitOps en nuestra plataforma.
+Introducción | Alcance.
+Contexto | Cómo trabajo en mi día a día con GitOps.
 Teoría | Clúster, manifiestos, reconciliación y GitOps en CI/CD.
 Demo | GitOps con kind: un commit, un drift y un rollback.
 ```
