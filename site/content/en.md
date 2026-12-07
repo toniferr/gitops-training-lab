@@ -10,6 +10,13 @@ Content of this training's website. Conventions (see site/README.md):
 - "repo:path" links point to the file on GitHub, on the published branch.
 -->
 
+```flow
+Introduction | What we'll cover today, and what we won't.
+Context | Where GitOps fits in our platform.
+Theory | Clusters, manifests, reconciliation and GitOps in CI/CD.
+Demo | GitOps with kind: a commit, a drift and a rollback.
+```
+
 ## What this talk is (and isn't) about {Scope}
 
 How software gets to run, **not the software itself**.
