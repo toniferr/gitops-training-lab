@@ -12,8 +12,8 @@
       present: 'Presentar', exit: 'Salir',
       prev: 'Anterior', next: 'Siguiente', copy: 'Copiar', copied: 'Copiado',
       training: 'Formación', minutes: 'min', branch: 'Rama', start: 'Inicio',
-      allTrainings: 'Todas las formaciones', learner: 'Guía del alumno',
-      source: 'Material en GitHub', edit: 'Editar esta página',
+      allTrainings: 'Todas las formaciones', learner: 'Get started',
+      edit: 'Editar esta página',
       keys: '← → navegar · F pantalla completa · Esc salir',
       fallback: 'Esta formación todavía no está traducida a este idioma; se muestra la versión original.',
       error: 'No se ha podido cargar el contenido de la formación.',
@@ -24,8 +24,8 @@
       present: 'Present', exit: 'Exit',
       prev: 'Previous', next: 'Next', copy: 'Copy', copied: 'Copied',
       training: 'Training', minutes: 'min', branch: 'Branch', start: 'Start',
-      allTrainings: 'All trainings', learner: 'Learner guide',
-      source: 'Material on GitHub', edit: 'Edit this page',
+      allTrainings: 'All trainings', learner: 'Get started',
+      edit: 'Edit this page',
       keys: '← → navigate · F fullscreen · Esc exit',
       fallback: 'This training is not translated into this language yet; showing the original version.',
       error: 'The training content could not be loaded.',
@@ -111,7 +111,6 @@
       </ul>
       <div class="hero-links">
         ${link('learner')}
-        <a class="btn btn-ghost" href="https://github.com/${esc(meta.repo)}/tree/${esc(state.branch)}">${esc(ui.source)}</a>
       </div>`;
     return el;
   }
